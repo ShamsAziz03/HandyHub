@@ -13,12 +13,14 @@
 - docs/decisions/ADR-003 (localStorage first, PostgreSQL later)
 - specs/001-booking.md (user stories, business rules R1-R10, messages M1-M11, acceptance criteria AC1-AC13)
 - tests/tests-001.md (14 test cases for booking, 2 nasty input tests)
+- Frontend app (Vite, React, TypeScript, Tailwind CSS, React Router) with `auth`, `providers`, and `bookings` features using localStorage services
+- Vitest automated tests T1-T14 passing (`npm test`) and production build passing (`npm run build`)
 
 ---
 
 ## In progress
 
-Build the FE code
+None
 
 ---
 
